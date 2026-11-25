@@ -1,0 +1,29 @@
+paimon-flink/paimon-flink-common/src/main/java/org/apache/paimon/flink/source/align/AlignedContinuousFileSplitEnumerator.java
+  s_49ca0444e95946::t_a9ab673f5757b9 206
+paimon-flink/paimon-flink-common/src/main/java/org/apache/paimon/flink/source/ContinuousFileSplitEnumerator.java
+  s_49ca0444e95946::t_d222fbe618bc3d 234-237
+paimon-flink/paimon-flink-common/src/test/java/org/apache/paimon/flink/source/align/AlignedContinuousFileSplitEnumeratorTest.java
+  s_49ca0444e95946::t_835c32bf8f9102 223-231,234-253,255-284
+  s_49ca0444e95946::t_ff07f394708142 70-71
+  s_49ca0444e95946::t_10b23763882a33 254
+  s_49ca0444e95946::t_b6f24c5252a387 23,26
+  s_49ca0444e95946::t_cab1d00f83baef 39-41
+  s_49ca0444e95946::t_cb5da99236c5f4 49-50,53-56
+  s_49ca0444e95946::t_40fdd59784ba21 232-233
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.52-trip",
+  "base_commit_sha": "532acb95496ad702375a521f80c116f35b0dd204",
+  "prompts": {},
+  "sessions": {
+    "s_49ca0444e95946": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-5327eebf-1dc6-4cf6-83f9-79d58667a58d",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "Alex <1668926294@qq.com>"
+    }
+  }
+}
