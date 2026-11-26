@@ -1,0 +1,25 @@
+paimon-flink/paimon-flink-cdc/src/test/java/org/apache/paimon/flink/pipeline/cdc/source/enumerator/CDCSourceEnumeratorTest.java
+  s_60b3fd2aa9420b::t_6af90a148770da 407-408,411-420,423-432
+  s_60b3fd2aa9420b::t_830eb35082ae89 52
+  s_60b3fd2aa9420b::t_6123ec4e730286 409-410
+  s_60b3fd2aa9420b::t_fc20e24502f211 65
+  s_60b3fd2aa9420b::t_a0a1604ea9669c 421-422
+paimon-flink/paimon-flink-cdc/src/main/java/org/apache/paimon/flink/pipeline/cdc/source/enumerator/CDCSourceEnumerator.java
+  s_60b3fd2aa9420b::t_5a39d2408e3e1b 156-160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.52-trip",
+  "base_commit_sha": "8cbdc1c2beddbc4c33e3e550d3b18f6ea5a3cb88",
+  "prompts": {},
+  "sessions": {
+    "s_60b3fd2aa9420b": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-a8a8a2d5-561b-472a-b84d-e94d30fa7348",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "Alex <1668926294@qq.com>"
+    }
+  }
+}
