@@ -1,0 +1,21 @@
+paimon-flink/paimon-flink-common/src/main/java/org/apache/paimon/flink/procedure/CreateTagFromWatermarkProcedure.java
+  s_fb75a5e4b4fe7e::t_482b64f063a5af 73-75
+paimon-flink/paimon-flink-common/src/test/java/org/apache/paimon/flink/procedure/CreateTagFromWatermarkProcedureITCase.java
+  s_fb75a5e4b4fe7e::t_d935cc1b095c58 187-209
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.52-trip",
+  "base_commit_sha": "8bde950d2be8db51b3aa3cd21b78eaf6a4a0ee4e",
+  "prompts": {},
+  "sessions": {
+    "s_fb75a5e4b4fe7e": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-ec758591-9699-442b-af5f-41f8bad10004",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "Alex <1668926294@qq.com>"
+    }
+  }
+}
