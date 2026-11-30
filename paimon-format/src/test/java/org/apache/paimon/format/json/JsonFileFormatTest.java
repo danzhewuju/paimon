@@ -738,6 +738,82 @@ public class JsonFileFormatTest extends FormatReadWriteTest {
         assertThat(result.get(0).getString(1).toString()).isEqualTo("-0.0");
     }
 
+    @Test
+    public void testReadCdcPayloadAsStringKeepsRawText() throws IOException {
+        RowType dataType =
+                RowType.of(
+                        new DataType[] {
+                            DataTypes.ROW(
+                                    DataTypes.FIELD(0, "before", DataTypes.STRING()),
+                                    DataTypes.FIELD(1, "after", DataTypes.STRING()),
+                                    DataTypes.FIELD(2, "op", DataTypes.STRING()))
+                        },
+                        new String[] {"payload"});
+        String data =
+                "{\"schema\":{\"type\":\"struct\",\"name\":\"shop.orders.Envelope\"},"
+                        + "\"payload\":{\"before\":{\"id\":1001,\"status\":\"CREATED\"},"
+                        + "\"after\":{\"id\":1001,\"status\":\"PAID\"},"
+                        + "\"source\":{\"connector\":\"mysql\",\"db\":\"shop\",\"table\":\"orders\"},"
+                        + "\"op\":\"u\",\"ts_ms\":1700000000123}}";
+
+        List<InternalRow> rows = readRawJson(dataType, data);
+
+        assertThat(rows).hasSize(1);
+        InternalRow payload = rows.get(0).getRow(0, 3);
+        assertThat(payload.getString(0).toString())
+                .isEqualTo("{\"id\":1001,\"status\":\"CREATED\"}");
+        assertThat(payload.getString(1).toString()).isEqualTo("{\"id\":1001,\"status\":\"PAID\"}");
+        assertThat(payload.getString(2).toString()).isEqualTo("u");
+    }
+
+    @Test
+    public void testReadEventPropertiesAsStringKeepsRawText() throws IOException {
+        // Tracking events from a client SDK: free-form properties and device context are
+        // nested objects whose keys vary by event, so the table declares them as STRING.
+        RowType rowType =
+                RowType.of(
+                        new DataType[] {
+                            DataTypes.STRING(),
+                            DataTypes.BIGINT(),
+                            DataTypes.STRING(),
+                            DataTypes.ARRAY(DataTypes.STRING()),
+                            DataTypes.MAP(DataTypes.STRING(), DataTypes.STRING())
+                        },
+                        new String[] {"event", "user_id", "properties", "items", "context"});
+        String json =
+                "{\"event\":\"order_submit\",\"user_id\":10086,"
+                        + "\"properties\":{\"page\":\"checkout\",\"sku_ids\":[101,102],\"coupon\":null},"
+                        + "\"items\":[{\"sku_id\":101,\"qty\":2},{\"sku_id\":102,\"qty\":1}],"
+                        + "\"context\":{\"app_version\":\"5.3.0\","
+                        + "\"device\":{\"os\":\"iOS\",\"model\":\"iPhone15,2\"}}}\n"
+                        // Older SDK versions send the same properties as a JSON-encoded string.
+                        + "{\"event\":\"page_view\",\"user_id\":10087,"
+                        + "\"properties\":\"{\\\"page\\\":\\\"home\\\"}\"}\n"
+                        + "{\"event\":\"app_launch\",\"user_id\":10088,\"properties\":{}}";
+
+        List<InternalRow> result = readRawJson(rowType, json);
+
+        assertThat(result).hasSize(3);
+        InternalRow submit = result.get(0);
+        assertThat(submit.getString(2).toString())
+                .isEqualTo("{\"page\":\"checkout\",\"sku_ids\":[101,102],\"coupon\":null}");
+        assertThat(submit.getArray(3).size()).isEqualTo(2);
+        assertThat(submit.getArray(3).getString(0).toString())
+                .isEqualTo("{\"sku_id\":101,\"qty\":2}");
+        assertThat(submit.getArray(3).getString(1).toString())
+                .isEqualTo("{\"sku_id\":102,\"qty\":1}");
+        InternalMap context = submit.getMap(4);
+        assertThat(context.valueArray().getString(findMapKey(context, "app_version")).toString())
+                .isEqualTo("5.3.0");
+        assertThat(context.valueArray().getString(findMapKey(context, "device")).toString())
+                .isEqualTo("{\"os\":\"iOS\",\"model\":\"iPhone15,2\"}");
+
+        // A JSON-encoded string is read as its value, matching the nested-object form.
+        assertThat(result.get(1).getString(2).toString()).isEqualTo("{\"page\":\"home\"}");
+        // An empty object must stay distinguishable from an empty string.
+        assertThat(result.get(2).getString(2).toString()).isEqualTo("{}");
+    }
+
     @Override
     public boolean supportDataFileWithoutExtension() {
         return true;

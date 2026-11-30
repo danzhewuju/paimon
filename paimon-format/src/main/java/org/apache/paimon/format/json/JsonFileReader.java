@@ -136,11 +136,17 @@ public class JsonFileReader extends AbstractTextFileReader {
             case ROW:
                 return convertJsonRow(node, (RowType) dataType, options);
             default:
-                // Non-DECIMAL types keep the double text they got before BigDecimal parsing.
-                String text =
-                        node.isBigDecimal() && !dataType.is(DataTypeRoot.DECIMAL)
-                                ? String.valueOf(node.doubleValue())
-                                : node.asText();
+                String text;
+                if (node.isContainerNode()) {
+                    // asText() of an object or array node is "", so a STRING column over a
+                    // nested JSON value keeps the raw document, as Flink and Spark readers do.
+                    text = node.toString();
+                } else if (node.isBigDecimal() && !dataType.is(DataTypeRoot.DECIMAL)) {
+                    // Non-DECIMAL types keep the double text they got before BigDecimal parsing.
+                    text = String.valueOf(node.doubleValue());
+                } else {
+                    text = node.asText();
+                }
                 return convertPrimitiveStringToType(text, dataType, options);
         }
     }
