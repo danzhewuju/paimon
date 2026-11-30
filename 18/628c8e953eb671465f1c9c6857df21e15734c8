@@ -1,0 +1,21 @@
+paimon-format/src/test/java/org/apache/paimon/format/json/JsonFileFormatTest.java
+  s_0b9ebe26c57090::t_412fbd87b6bc65 741-771
+paimon-format/src/main/java/org/apache/paimon/format/json/JsonFileReader.java
+  s_0b9ebe26c57090::t_44614f510fb7c5 139-149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.52-trip",
+  "base_commit_sha": "18628c8e953eb671465f1c9c6857df21e15734c8",
+  "prompts": {},
+  "sessions": {
+    "s_0b9ebe26c57090": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-96e596fe-5c49-4a77-82f9-d6e038b7ec71",
+        "model": "kiro-2/claude-fable-5-1-thinking"
+      },
+      "human_author": "Alex <1668926294@qq.com>"
+    }
+  }
+}
