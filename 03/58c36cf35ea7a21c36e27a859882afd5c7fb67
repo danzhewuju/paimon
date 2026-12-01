@@ -1,0 +1,27 @@
+paimon-format/src/test/java/org/apache/paimon/format/json/JsonFileFormatTest.java
+  s_2d9e8db8ac0478::t_4d0861f5ef8d8e 742,744-751,753-758,760,763-814
+  h_4763bf4202202c 743,752,759,761-762
+paimon-format/src/main/java/org/apache/paimon/format/json/JsonFileReader.java
+  h_4763bf4202202c 139-149
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "0358c36cf35ea7a21c36e27a859882afd5c7fb67",
+  "prompts": {},
+  "humans": {
+    "h_4763bf4202202c": {
+      "author": "Alex <1668926294@qq.com>"
+    }
+  },
+  "sessions": {
+    "s_2d9e8db8ac0478": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a23135-4916-72d7-992c-ed1ec2567389",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Alex <1668926294@qq.com>"
+    }
+  }
+}
