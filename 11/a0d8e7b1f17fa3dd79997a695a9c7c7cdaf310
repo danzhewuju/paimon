@@ -1,0 +1,19 @@
+paimon-flink/paimon-flink-common/src/test/java/org/apache/paimon/flink/source/align/AlignedContinuousFileSplitEnumeratorTest.java
+  s_3339502230f949::t_fead6239934a50 37,40,59,215-219,223-244,255,283-287,299
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "11a0d8e7b1f17fa3dd79997a695a9c7c7cdaf310",
+  "prompts": {},
+  "sessions": {
+    "s_3339502230f949": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-a6d6d9a7-e34d-466f-8090-8dad6fcf7d19",
+        "model": "auto/gpt-6.2-astra"
+      },
+      "human_author": "Alex <1668926294@qq.com>"
+    }
+  }
+}
