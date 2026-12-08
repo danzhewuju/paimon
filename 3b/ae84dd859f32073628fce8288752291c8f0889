@@ -1,0 +1,23 @@
+paimon-python/pypaimon/cli/cli_table.py
+  s_75d025cea0f041::t_5b1e03e692dde6 28,131-133,156,164-185
+paimon-python/pypaimon/tests/cli_table_test.py
+  s_75d025cea0f041::t_ee026393a29554 2575-2596,2608
+  s_75d025cea0f041::t_17100b682eff5b 2597-2607
+  s_75d025cea0f041::t_5d4e6da8a180e5 21-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "3bae84dd859f32073628fce8288752291c8f0889",
+  "prompts": {},
+  "sessions": {
+    "s_75d025cea0f041": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-c050729d-b566-4728-9d4c-596cae8e2307",
+        "model": "codex/gpt-6.2-sol"
+      },
+      "human_author": "Alex <1668926294@qq.com>"
+    }
+  }
+}
