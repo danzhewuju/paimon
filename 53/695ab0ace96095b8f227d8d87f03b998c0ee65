@@ -1,0 +1,22 @@
+paimon-python/pypaimon/tests/cli_table_test.py
+  s_7429b05c3c61c6::t_82308f11226ef7 2758
+  s_7429b05c3c61c6::t_88d70646f640e7 2741-2757,2759
+paimon-python/pypaimon/cli/cli_table.py
+  s_7429b05c3c61c6::t_f46bd0c0fcddfd 159-163,185,193-208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "53695ab0ace96095b8f227d8d87f03b998c0ee65",
+  "prompts": {},
+  "sessions": {
+    "s_7429b05c3c61c6": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-da41ffec-914e-4ec1-914e-4ebc552d251b",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "Alex <1668926294@qq.com>"
+    }
+  }
+}
