@@ -1,0 +1,21 @@
+paimon-flink/paimon-flink-cdc/src/test/java/org/apache/paimon/flink/action/cdc/format/json/JsonRecordParserTest.java
+  s_a9715e0c428891::t_fce3b1b95fb801 1-68
+paimon-flink/paimon-flink-cdc/src/main/java/org/apache/paimon/flink/action/cdc/format/AbstractJsonRecordParser.java
+  s_a9715e0c428891::t_fce3b1b95fb801 42,90-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "b186ed6a7b5273cefc16f80e981f1f0752c4fd0e",
+  "prompts": {},
+  "sessions": {
+    "s_a9715e0c428891": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-641a4ad1-3784-4399-9f52-503a158316ce",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "Alex <1668926294@qq.com>"
+    }
+  }
+}
