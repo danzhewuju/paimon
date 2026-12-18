@@ -1,0 +1,19 @@
+paimon-flink/paimon-flink-cdc/src/test/java/org/apache/paimon/flink/action/cdc/kafka/KafkaSyncTableActionITCase.java
+  s_a9715e0c428891::t_032d1659e536b7 1021
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "e5c2544047da8a36348803cb001cce223340dd35",
+  "prompts": {},
+  "sessions": {
+    "s_a9715e0c428891": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-641a4ad1-3784-4399-9f52-503a158316ce",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": "Alex <1668926294@qq.com>"
+    }
+  }
+}
