@@ -1,0 +1,22 @@
+paimon-common/src/test/java/org/apache/paimon/fs/FileIOBehaviorTestBase.java
+  s_a8e501749257d6::t_e08ba967f6b7c9 90-93,95-105,107-117,119-126
+  s_a8e501749257d6::t_3e3baddf859962 94,106,118,304-307
+paimon-common/src/main/java/org/apache/paimon/fs/LazySeekableInputStream.java
+  s_a8e501749257d6::t_3e3baddf859962 23,87-90,103-106,110-113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "4c066ce0846db7a7f6e80a80ae73ee991377b4c0",
+  "prompts": {},
+  "sessions": {
+    "s_a8e501749257d6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a735-fc1e-72e1-8994-90274bdb9aa4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Alex <1668926294@qq.com>"
+    }
+  }
+}
