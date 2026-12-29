@@ -1,0 +1,40 @@
+paimon-flink/paimon-flink-common/src/main/java/org/apache/paimon/flink/FlinkCatalog.java
+  s_f92efa5b98e92b::t_e518be052ba167 1166,1170-1175,1179-1182,1184,1209
+  s_0793ca1c164a16::t_bf1a82c2e7f76d 1167-1168
+paimon-flink/paimon-flink-common/src/test/java/org/apache/paimon/flink/FlinkCatalogPropertiesUtilTest.java
+  s_0793ca1c164a16::t_bf1a82c2e7f76d 142,169,171-175
+paimon-flink/paimon-flink-common/src/main/java/org/apache/paimon/flink/utils/FlinkCatalogPropertiesUtil.java
+  s_f92efa5b98e92b::t_e518be052ba167 125-126,133-134,145,168-173,180
+  s_0793ca1c164a16::t_bf1a82c2e7f76d 136-137,139-141
+paimon-flink/paimon-flink-common/src/main/java/org/apache/paimon/flink/SystemCatalogTable.java
+  s_0793ca1c164a16::t_bf1a82c2e7f76d 40,73-74
+paimon-flink/paimon-flink-common/src/test/java/org/apache/paimon/flink/SchemaChangeITCase.java
+  s_f92efa5b98e92b::t_72203294c15d1e 21,23,1048-1069
+  s_f92efa5b98e92b::t_698e396fef051a 1070-1075,1088-1099
+  s_f92efa5b98e92b::t_2c0da2c9194349 1100-1102
+  s_0793ca1c164a16::t_517b0665f1da9b 1076-1087,1103-1105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "264cbb782f8027c22b18e826a4d48c60d118fac1",
+  "prompts": {},
+  "sessions": {
+    "s_0793ca1c164a16": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "kettu-f826c7fcd831436180488852aa539be8",
+        "model": "codex/gpt-6.3-astra"
+      },
+      "human_author": null
+    },
+    "s_f92efa5b98e92b": {
+      "agent_id": {
+        "tool": "deepseekharness",
+        "id": "session-d42fd458-4c2d-45b7-9eb0-1451fc5edbe5",
+        "model": "codex/gpt-6.2-astra"
+      },
+      "human_author": "Alex <1668926294@qq.com>"
+    }
+  }
+}
